@@ -1,0 +1,1213 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PHẦN 1 CÂU HỎI TRẮC NGHIỆM GIẢI PHẪU HỆ XƯƠNG - KHỚP</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- React & ReactDOM -->
+    <script src="https://unpkg.com/react@18/umd/react.production.min.js" crossorigin></script>
+    <script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js" crossorigin></script>
+    
+    <!-- Babel -->
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+
+    <style>
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    </style>
+</head>
+<body class="bg-slate-100">
+    <div id="root"></div>
+
+    <script type="text/babel">
+        const { useState, useEffect } = React;
+
+        const rawQuizData = `
+PHẦN 1 CÂU HỎI TRẮC NGHIỆM GIẢI PHẪU HỆ XƯƠNG - KHỚP
+TEAMDRCAT
+Tài liệu được biên soạn dựa trên kiến thức chuẩn Y HÀ NỘI
+ 
+Phần I: Đại cương Hệ Xương - Khớp
+Câu 1. Thành phần nào trong chất nền ngoại bào của xương chịu trách nhiệm chính cho tính mềm dẻo của xương, giúp xương chống lại lực kéo và xoắn?
+A. Tinh thể hydroxyapatite
+B. Sợi collagen
+C. Calcium carbonate
+D. Tế bào xương 
+Đáp án: B
+Giải thích: Chất nền ngoại bào của xương chứa khoảng 30% sợi collagen và 55% muối kết tinh. Trong đó, "Muối khoáng tạo nên tính cứng của xương, collagen tạo nên tính mềm dẻo của xương".Tính mềm dẻo do collagen cung cấp giúp xương có khả năng chịu được các lực uốn cong, kéo và xoắn mà không bị gãy giòn. Tinh thể hydroxyapatite và calcium carbonate tạo nên tính cứng. Tế bào xương là thành phần tế bào, không phải là thành phần chính tạo nên đặc tính cơ học của chất nền.
+Câu 2. Dựa trên chỉ số T-score khi đo mật độ khoáng xương, một bệnh nhân được chẩn đoán là loãng xương khi T-score của họ là:
+A. Trên -1
+B. Từ -1 đến -2,5
+C. Dưới -2,5
+D. Bằng 0
+Đáp án: C
+Giải thích: "T-score trên -1 là bình thường, từ -1 đến 2,5 là BMD thấp, dưới -2.5 là loãng xương".
+Câu 3. Lớp sâu của màng ngoài xương có vai trò quan trọng nào sau đây?
+A. Chứa nhiều mạch máu và thần kinh cảm giác đau
+B. Là nơi bám cho các gân và dây chằng
+C. Giúp xương phát triển về chiều dày
+D. Bảo vệ và nuôi dưỡng lớp xương vỏ bên ngoài
+Đáp án: C
+Giải thích: Màng ngoài xương gồm hai lớp. Lớp nông là lớp mô liên kết dày đặc giàu mạch máu và thần kinh. "Lớp sâu là lớp chứa các tế bào sinh xương giúp xương phát triển về chiều dày".Các vai trò khác như bảo vệ, nuôi dưỡng và nơi bám gân, dây chằng chủ yếu thuộc về lớp nông và toàn bộ màng.
+Câu 4. Ở người trưởng thành, tủy đỏ (có chức năng tạo máu) KHÔNG được tìm thấy ở vị trí nào sau đây?
+A. Xương ức
+B. Các đốt sống
+C. Ổ tủy của thân xương dài
+D. Xương chậu
+Đáp án: C
+Giải thích: Những nơi chứa tủy đỏ ở người trưởng thành bao gồm "xương chậu, xương ức, các xương sườn, các đốt sống, đầu gần các xương cánh tay và đùi". Ngược lại, "ổ tủy ở người trưởng thành là khoang hình trụ bên trong thân xương dài chứa tủy vàng và các mạch máu nuôi xương". Tủy vàng chủ yếu dự trữ mỡ.
+Câu 5. Xương bánh chè được phân loại là loại xương gì?
+A. Xương dài
+B. Xương ngắn
+C. Xương dẹt
+D. Xương vừng
+Đáp án: D
+Giải thích: "Xương mà nằm trong gân được gọi là xương vừng. [...] Xương bánh chè là xương vừng lớn nhất".Xương vừng có tác dụng thay đổi hướng lực kéo của gân và tạo lợi thế cơ học.
+Câu 6. Quá trình cốt hóa nội màng là cơ chế hình thành chính của nhóm xương nào?
+A. Các xương chi
+B. Các đốt sống
+C. Các xương dẹt của sọ và xương đòn
+D. Các xương cổ tay và cổ chân
+Đáp án: C
+Giải thích: "Cốt hóa nội màng là cách cốt hóa để tạo nên các xương dẹt của sọ, các xương hàm ở mặt và xương đòn".Hầu hết các xương còn lại của cơ thể, như xương chi và đốt sống, được hình thành theo kiểu cốt hóa nội sụn.
+Câu 7. Tình huống lâm sàng: Một bé trai 8 tuổi bị gãy xương cẳng tay. Phim X-quang cho thấy đường gãy ở đầu dưới xương quay, đi qua một cấu trúc sụn chưa cốt hóa. Tổn thương cấu trúc này có thể dẫn đến biến chứng lâu dài nghiêm trọng nhất là gì?
+A. Chậm liền xương
+B. Rối loạn phát triển chiều dài của xương
+C. Hoại tử vô khuẩn đầu xương
+D. Hình thành can xương lệch
+Đáp án: B
+Giải thích: Cấu trúc sụn chưa cốt hóa ở giữa thân xương và đầu xương của trẻ em là "tấm đầu xương hay tấm tăng trưởng giúp xương tăng trưởng về chiều dài".Tổn thương tấm tăng trưởng có thể làm ngừng hoặc làm lệch quá trình tăng sinh sụn và cốt hóa, dẫn đến rối loạn phát triển chiều dài của xương, gây ra các biến dạng như chi ngắn hoặc chi lệch trục.
+Câu 8. Trong quá trình liền xương, "can sụn sợi" được hình thành ở giai đoạn nào và do tế bào nào tạo ra?
+A. Giai đoạn phản ứng, do đại thực bào tạo ra
+B. Giai đoạn can xương mềm, do nguyên bào sợi và tế bào sụn tạo ra
+C. Giai đoạn can xương cứng, do tạo cốt bào tạo ra
+D. Giai đoạn sửa chữa xương, do hủy cốt bào tạo ra
+Đáp án: B
+Giải thích: Sau giai đoạn phản ứng viêm ban đầu, quá trình liền xương bước vào giai đoạn hình thành can mềm. "Trong thời gian khoảng 3 tuần, các nguyên bào sợi từ màng ngoài xương xâm nhập ổ gãy và sản xuất ra các sợi collagen; đồng thời, các tế bào sinh xương từ màng ngoài xương biến thành tế bào sụn và tạo ra mô sụn. Các sự kiện này dẫn tới sự hình thành can sụn sợi".Giai đoạn này được gọi là giai đoạn can xương mềm.
+Câu 9. Khớp giữa các thân đốt sống, được nối với nhau bằng đĩa gian đốt sống, được phân loại là loại khớp nào?
+A. Khớp sụn trong 
+B. Khớp sụn sợi 
+C. Khớp sợi - khớp chằng 
+D. Khớp hoạt dịch phẳng
+Đáp án: B
+Giải thích: "Các khớp sụn sợi trong cơ thể bao gồm các khớp giữa các thân đốt sống, khớp cán ức thân ức, khớp mu".Đặc điểm của khớp sụn sợi là có một đĩa sụn sợi (ví dụ: đĩa gian đốt sống) nằm giữa hai mặt xương được phủ sụn trong, cho phép một cử động hạn chế.
+Câu 10. Cấu trúc nào của khớp hoạt dịch có chức năng chính là hấp thụ lực nén ép, giảm ma sát và không có mạch máu hay thần kinh?
+A. Màng hoạt dịch
+B. Lớp xơ bao khớp
+C. Sụn khớp
+D. Đệm mỡ nội khớp
+Đáp án: C
+Giải thích: Sụn khớp "có thể hơi nén ép được và chun giãn, thích hợp với bề mặt chuyển động. Nó cũng có khả năng hấp thu các lực nén ép... Sụn khớp không có thần kinh hay mạch máu". Điều này giải thích tại sao tổn thương sụn khớp rất khó lành.
+Câu 11. Tình huống lâm sàng: Một bệnh nhân bị nhiễm trùng da sâu ở vùng gần khớp gối. Vài ngày sau, bệnh nhân có biểu hiện sưng, nóng, đỏ, đau và tràn dịch khớp gối. Con đường lây lan nhiễm trùng vào khớp có khả năng nhất là gì?
+A. Qua đường máu toàn thân
+B. Qua sự xuyên thủng trực tiếp của sụn khớp
+C. Qua các lỗ thông giữa túi hoạt dịch ngoài khớp và ổ khớp
+D. Qua sự lan truyền dọc theo dây chằng
+Đáp án: C
+Giải thích: Màng hoạt dịch của khớp có thể thông với các túi hoạt dịch bên ngoài qua các lỗ trên lớp xơ bao khớp. "Màng hoạt dịch liên tiếp với màng của các túi hoạt dịch ngoài khớp qua các lỗ ở lớp xơ bao khớp. Những chỗ thông này là con đường tiềm tàng để lan truyền nhiễm trùng vào trong khớp".
+Câu 12. Khớp hoạt dịch nào sau đây cho phép cử động trên ba trục (ba cấp độ tự do)?
+A. Khớp khuỷu (cánh tay - trụ)
+B. Khớp cổ tay (quay - cổ tay)
+C. Khớp vai (ổ chảo - cánh tay)
+D. Khớp gian đốt ngón tay
+Đáp án: C
+Giải thích: Khớp vai là một khớp cầu, là loại khớp nhiều trục. "Các khớp cầu có cấp độ tự do cao nhất với ba trục chuyển động: gấp - duỗi, giạng - khép và xoay". Các khớp khác trong lựa chọn có ít trục hơn: khớp khuỷu và gian đốt ngón là khớp bản lề (1 trục), khớp cổ tay là khớp lồi cầu (2 trục).
+Câu 13. Sụn viền ở khớp vai và khớp hông có chức năng chính là gì?
+A. Tiết ra dịch khớp để bôi trơn
+B. Làm sâu thêm ổ khớp và tăng diện tích tiếp xúc
+C. Ngăn cản sự trượt của các đầu xương
+D. Chứa các thụ thể cảm giác đau
+Đáp án: B
+Giải thích: "Ở khớp vai và khớp hông, viền ổ chảo và viền ổ cối được gắn các vòng sụn sợi gọi là sụn viền . [...] Chúng làm cho các ổ khớp sâu thêm và làm tăng thêm diện tích tiếp xúc".Điều này giúp tăng cường sự vững chắc cho các khớp chỏm cầu này.
+Câu 14. Theo luật Hilton, một khớp hoạt dịch được chi phối bởi các nhánh khớp của thần kinh nào?
+A. Các thần kinh chi phối cho vùng da trên khớp đó
+B. Các thần kinh chi phối cho các cơ vận động cho khớp đó
+C. Các thần kinh tự chủ đi theo mạch máu đến khớp
+D. Các thần kinh chỉ có chức năng cảm giác bản thể
+Đáp án: B
+Giải thích: "Một khớp động được chi phối bởi các nhánh khớp của các thần kinh chi phối cho các cơ vận động cho khớp đó".Đây là một nguyên tắc cơ bản trong giải phẫu thần kinh chi phối khớp.
+Câu 15. Gãy xương không hoàn toàn, trong đó một bên xương gãy và một bên cong, thường gặp ở trẻ em, được gọi là gì?
+A. Gãy vụn 
+B. Gãy hở 
+C. Gãy cành tươi 
+D. Gãy kín 
+Đáp án: C
+Giải thích: Do xương trẻ em có tính mềm dẻo cao hơn người lớn (tỷ lệ collagen cao hơn), chúng có thể bị gãy theo một kiểu đặc biệt. "Xương có thể gãy không hoàn toàn, một bên gãy, một bên cong, gọi là gãy cành tươi".
+Phần II: Xương và Khớp của Chi Trên
+Câu 16. Vị trí gãy thường gặp nhất của xương đòn là ở đâu?
+A. Đầu ức
+B. Đầu cùng vai
+C. Chỗ nối 1/3 ngoài và 2/3 trong của thân xương
+D. Ngay tại vị trí củ nón
+Đáp án: C
+Giải thích: "Gãy thường ở chỗ nối các phần ba ngoài và giữa, nơi có thay đổi độ cong và là phần yếu nhất của xương".Đây là điểm chuyển tiếp giữa đoạn xương hình trụ và đoạn xương dẹt, làm cho nó dễ bị tổn thương khi có lực tác động gián tiếp.
+Câu 17. Cấu trúc nào sau đây KHÔNG phải là một phần của cung cùng quạ?
+A. Mỏm cùng vai
+B. Mỏm quạ
+C. Dây chằng cùng quạ
+D. Ổ chảo xương vai
+Đáp án: D
+Giải thích: Cung cùng quạ là một vòm xương - dây chằng nằm phía trên khớp vai, có vai trò bảo vệ và ngăn chỏm xương cánh tay trật lên trên. "Mỏm cùng vai, dây chằng cùng quạ và mỏm quạ tạo nên một cung chắn trên khớp vai".Ổ chảo là mặt khớp của xương vai, nằm bên dưới cung này.
+Câu 18. Tình huống lâm sàng: Một bệnh nhân bị gãy 1/3 giữa thân xương cánh tay. Khi khám, bệnh nhân không thể duỗi cổ tay và các ngón tay (dấu hiệu "bàn tay rũ"). Tổn thương thần kinh nào có khả năng xảy ra nhất?
+A. Thần kinh nách
+B. Thần kinh giữa
+C. Thần kinh trụ
+D. Thần kinh quay
+Đáp án: D
+Giải thích: Thân xương cánh tay có mối liên quan mật thiết với thần kinh quay. "Trên mặt sau có một rãnh nông chạy chếch xuống dưới và ra ngoài, gọi là rãnh thần kinh quay, nơi mà thần kinh quay cùng động mạch cánh tay sâu đi qua"."Gãy giữa thân xương dưới chỗ bám của cơ delta có thể làm tổn thương thần kinh quay đi trong rãnh thần kinh quay".Thần kinh quay chi phối cho các cơ duỗi ở cẳng tay, do đó tổn thương nó sẽ gây ra dấu hiệu "bàn tay rũ".
+Câu 19. Củ lớn của xương cánh tay là nơi bám của gân các cơ nào sau đây?
+A. Cơ trên gai, cơ dưới gai, cơ tròn bé
+B. Cơ dưới vai, cơ tròn lớn
+C. Cơ delta, cơ ngực lớn
+D. Cơ quạ cánh tay, cơ cánh tay
+Đáp án: A
+Giải thích: Củ lớn là một mốc xương quan trọng ở đầu gần xương cánh tay. "Mặt sau - trên của nó [củ lớn], từ trên xuống, lần lượt có 3 diện bám của cơ trên gai, cơ dưới gai và cơ tròn bé".Các cơ này thuộc nhóm cơ chóp xoay.
+Câu 20. Ròng rọc của xương cánh tay tiếp khớp với cấu trúc nào của xương trụ?
+A. Chỏm xương trụ
+B. Mỏm vẹt
+C. Khuyết ròng rọc
+D. Khuyết quay
+Đáp án: C
+Giải thích: Khớp khuỷu được hình thành bởi sự tiếp khớp của các đầu xương. Cụ thể, "ròng rọc ở trong tiếp khớp với khuyết ròng rọc xương trụ".Khuyết ròng rọc của xương trụ có hình dạng như một cái móc, ôm lấy ròng rọc của xương cánh tay, tạo thành một khớp bản lề vững chắc.
+Câu 21. Tình huống lâm sàng: Một vận động viên ném bóng bị đau vai dữ dội khi thực hiện động tác giơ tay và xoay ngoài. Chẩn đoán hình ảnh cho thấy có tổn thương rách gân của một trong các cơ chóp xoay (đai xoay). Chức năng chính của đai xoay là gì?
+A. Gấp và duỗi cánh tay
+B. Giữ chỏm xương cánh tay ổn định trong ổ chảo
+C. Nâng và hạ xương vai
+D. Xoay trong và xoay ngoài xương đòn
+Đáp án: B
+Giải thích: Do sự nông của ổ chảo và sự lỏng lẻo của bao khớp, khớp vai phụ thuộc rất nhiều vào các cơ xung quanh để giữ vững. "Sức mạnh của khớp chủ yếu là do bốn cơ của đai xoay tăng cường cho phần trên của bao khớp. [...] Đai xoay có vai trò giữ chỏm xương cánh tay vào ổ chảo".
+Câu 22. Trong các xương cổ tay, xương nào nằm ở hàng gần và ngoài cùng nhất (phía xương quay)?
+A. Xương thuyền
+B. Xương nguyệt
+C. Xương thang
+D. Xương cả
+Đáp án: A
+Giải thích: Các xương cổ tay được xếp thành hai hàng. "Từ phía quay tới phía trụ, hàng gần có các xương thuyền, nguyệt, tháp và đậu".Do đó, xương thuyền là xương nằm ngoài cùng (phía quay) của hàng gần.
+Câu 23. Khớp cổ tay - đốt bàn tay của ngón cái (ngón I) là một khớp hoạt dịch kiểu yên. Kiểu khớp này cho phép ngón cái thực hiện cử động đặc trưng nào?
+A. Chỉ gấp và duỗi
+B. Chỉ xoay trục
+C. Đối chiếu 
+D. Chỉ trượt đơn thuần
+Đáp án: C
+Giải thích: Khớp yên của ngón cái là yếu tố giải phẫu quan trọng cho sự khéo léo của bàn tay người. "Xương đốt bàn tay thứ nhất so với các xương khác thì nằm ở trước hơn và xoay trong 90∘ trên trục của nó [...] Do đó, ngón tay cái gấp vào phía trong ngang qua gan tay và có thể xoay tới vị trí đối chiếu với mỗi ngón. Đối chiếu phụ thuộc vào xoay trong và là yếu tố chính trong sự khéo léo của bàn tay".
+Câu 24. Dây chằng nào của khớp khuỷu có vai trò giữ chỏm xương quay trong khuyết quay của xương trụ, cho phép cử động sấp - ngửa cẳng tay?
+A. Dây chằng bên trụ
+B. Dây chằng bên quay
+C. Thừng chéo
+D. Dây chằng vòng xương quay
+Đáp án: D
+Giải thích: "Dây chằng vòng xương quay đi từ bờ trước đến bờ sau khuyết quay xương trụ và ôm vòng quanh chỏm và cổ xương quay. Nó cùng với khuyết quay xương trụ tạo thành một ống chứa chỏm xương quay".Cấu trúc này cho phép chỏm xương quay xoay tự do trong ống, tạo ra cử động sấp và ngửa.
+Câu 25. Thần kinh giữa và các gân gấp đi từ cẳng tay xuống bàn tay được chứa trong một cấu trúc ống được tạo bởi các xương cổ tay và hãm gân gấp. Cấu trúc này được gọi là gì?
+A. Rãnh gian củ
+B. Ống cổ tay
+C. Hố khuỷu
+D. Màng gian cốt
+Đáp án: B
+Giải thích: Mặt gan tay của khối xương cổ tay tạo thành một rãnh lõm sâu gọi là rãnh cổ tay. "Hãm gân gấp bám vào hai bờ rãnh, biến rãnh thành ống cổ tay chứa các gân gấp và thần kinh giữa".
+Câu 26. Cổ giải phẫu và cổ phẫu thuật của xương cánh tay là hai khái niệm khác nhau. Cổ phẫu thuật là vị trí nào và liên quan đến nguy cơ tổn thương cấu trúc nào?
+A. Là rãnh viền quanh chỏm; liên quan đến thần kinh quay
+B. Là chỗ thắt giữa đầu gần và thân xương; liên quan đến thần kinh nách
+C. Là rãnh gian củ; liên quan đến gân cơ nhị đầu
+D. Là chỗ nối thân xương và đầu xa; liên quan đến thần kinh trụ
+Đáp án: B
+Giải thích: Cổ giải phẫu là đường viền quanh chỏm xương cánh tay. Cổ phẫu thuật là "chỗ thắt lại ở phía xa của các củ, nơi đầu gần tiếp nối với thân xương".Đây là vị trí thường xảy ra gãy xương ở người lớn tuổi. "Gãy đầu gần thân xương có thể làm tổn thương thần kinh nách", và thần kinh nách đi vòng quanh cổ phẫu thuật.
+Câu 27. Khớp nào sau đây là khớp sợi kiểu khớp chằng?
+A. Khớp ức - đòn
+B. Khớp chày mác dưới
+C. Khớp đội - trục
+D. Khớp mu
+Đáp án: B
+Giải thích: "Khớp chằng là loại khớp sợi mà ở đó các bề mặt xương được liên kết với nhau bằng một dây chằng gian cốt ngắn, như ở khớp sợi chày mác dưới".Các khớp còn lại là: ức-đòn (hoạt dịch yên), đội-trục (hoạt dịch trục), khớp mu (sụn sợi).
+Câu 28. Cấu trúc nào ngăn cách ổ khớp của khớp quay trụ xa với ổ khớp của khớp cổ tay?
+A. Màng gian cốt
+B. Dây chằng vòng
+C. Đĩa khớp
+D. Xương đậu
+Đáp án: C
+Giải thích: Tại khớp quay-trụ xa, "Một đĩa khớp bằng sụn sợi nối xương trụ với xương quay. [...] Đĩa khớp ngăn cách ổ khớp của khớp quay trụ xa với ổ khớp của khớp cổ tay".
+Câu 29. Mỏm khuỷu của xương trụ lắp vào cấu trúc nào của xương cánh tay khi cẳng tay duỗi hoàn toàn?
+A. Hố vẹt
+B. Hố quay
+C. Hố khuỷu
+D. Ròng rọc
+Đáp án: C
+Giải thích: "Hố khuỷu nằm ở mặt sau, ngay trên ròng rọc, là nơi để cho đỉnh mỏm khuỷu lắp vào khi khuỷu duỗi".Điều này giúp khóa khớp khuỷu ở tư thế duỗi thẳng.
+Câu 30. So với các xương đốt bàn tay khác, xương đốt bàn tay I (của ngón cái) có đặc điểm xoay trục như thế nào?
+A. Xoay ngoài 45∘
+B. Xoay trong 90∘
+C. Không xoay
+D. Xoay ngoài 90∘
+Đáp án: B
+Giải thích: "Tuy nhiên, xương đốt bàn tay thứ nhất so với các xương khác thì nằm ở trước hơn và xoay trong 90∘ trên trục của nó để cho mặt mu trở nên mặt ngoài và mặt gan tay trở thành mặt trong".Sự xoay này là cơ sở cho cử động đối chiếu.
+Câu 31. Túi hoạt dịch nào nằm giữa gân cơ trên gai và cung cùng quạ, giúp gân trượt dễ dàng?
+A. Túi hoạt dịch dưới vai
+B. Túi hoạt dịch dưới mỏm cùng vai
+C. Túi hoạt dịch mỏm khuỷu
+D. Túi hoạt dịch nhị đầu quay
+Đáp án: B
+Giải thích: "Túi hoạt dịch dưới mỏm cùng vai. Đây là túi hoạt dịch rộng, nằm giữa cung cùng quạ và cơ delta ở mặt nông, gân cơ trên gai và bao khớp vai trên mặt sâu. [...] Nó [...] giúp cho cơ delta chuyển động dễ dàng trên bao khớp vai và gân cơ trên gai".
+Câu 32. Cơ nào sau đây KHÔNG thuộc nhóm cơ chóp xoay (đai xoay)?
+A. Cơ trên gai
+B. Cơ dưới gai
+C. Cơ tròn lớn
+D. Cơ dưới vai
+Đáp án: C
+Giải thích: Đai xoay được tạo nên bởi gân của bốn cơ: "cơ trên gai (ở trên), gân các cơ dưới gai và tròn bé (ở sau) và gân cơ dưới vai (ở trước)".Cơ tròn lớn cũng bám vào xương vai và xương cánh tay nhưng gân của nó không hợp vào bao khớp và chức năng chính của nó là khép và xoay trong cánh tay, không phải là giữ vững khớp vai.
+Câu 33. Rãnh cơ dưới đòn nằm ở mặt dưới của xương nào?
+A. Xương vai
+B. Xương ức
+C. Xương sườn I
+D. Xương đòn
+Đáp án: D
+Giải thích: Ở mặt dưới của xương đòn, "Phần ba giữa mặt dưới có rãnh cơ dưới đòn cho cơ dưới đòn bám".
+Câu 34. Khớp gian đốt ngón tay là khớp hoạt dịch kiểu gì?
+A. Khớp phẳng
+B. Khớp trục
+C. Khớp bản lề
+D. Khớp lồi cầu
+Đáp án: C
+Giải thích: "Các khớp gian đốt ngón tay là những khớp hoạt dịch kiểu bản lề [...] Những khớp một trục này chỉ có các cử động gấp và duỗi".
+Câu 35. Tình huống lâm sàng: Một đứa trẻ được bố mẹ nhấc bổng lên bằng cách nắm vào cẳng tay đang ở tư thế sấp. Sau đó, trẻ khóc và không cử động được khuỷu tay. Chẩn đoán có khả năng nhất là gì?
+A. Gãy trên lồi cầu xương cánh tay
+B. Trật khớp khuỷu ra sau
+C. Bán trật chỏm xương quay
+D. Viêm túi hoạt dịch mỏm khuỷu
+Đáp án: C
+Giải thích: Tình trạng này được gọi là "khuỷu tay của người trông trẻ". "Khi cầm một cẳng tay đứa trẻ (chưa đến tuổi đi học) và kéo cả người nó lên ở tư thế cẳng tay sấp [...], chỏm xương quay có thể tụt một phần ra khỏi dây chằng vòng, gây nên tình trạng bán trật".
+Câu 36. Mỏm vẹt là một phần của xương nào?
+A. Xương quay
+B. Xương trụ
+C. Xương cánh tay
+D. Xương vai
+Đáp án: B
+Giải thích: Mỏm vẹt là một mỏm xương ở đầu gần xương trụ, nhô ra phía trước. "Đầu gần [xương trụ][...] có 2 mỏm, mỏm khuỷu và mỏm vẹt".Mỏm vẹt lắp vào hố vẹt của xương cánh tay khi gấp khuỷu.
+Câu 37. Lồi củ delta là một diện xù xì hình chữ V nằm trên xương nào?
+A. Xương vai
+B. Xương đòn
+C. Xương cánh tay
+D. Xương quay
+Đáp án: C
+Giải thích: "Hơi ở trên điểm giữa của bờ ngoài [thân xương cánh tay] có một diện xù xì hình chữ V gọi là lồi củ delta".Đây là nơi bám của cơ delta.
+Câu 38. Trong các xương cổ tay, xương nào lớn nhất và nằm ở trung tâm hàng xa?
+A. Xương thuyền
+B. Xương nguyệt
+C. Xương cả
+D. Xương móc
+Đáp án: C
+Giải thích: Xương cả là xương lớn nhất trong khối xương cổ tay, nằm ở vị trí trung tâm của hàng xa, tiếp khớp với xương nguyệt ở hàng gần và các xương đốt bàn tay II, III, IV.
+Câu 39. Dây chằng nào khỏe nhất nối xương đòn với xương vai, có vai trò chính trong việc truyền trọng lực từ chi trên vào xương trục?
+A. Dây chằng cùng vai - đòn
+B. Dây chằng quạ - đòn
+C. Dây chằng sườn - đòn
+D. Dây chằng gian đòn
+Đáp án: B
+Giải thích: "Dây chằng quạ - đòn, nối phần ngoài xương đòn với mỏm quạ xương vai, là một dây chằng khỏe nhất trong các dây chằng nối xương đòn với xương vai".Nó gồm hai phần là dây chằng thang và dây chằng nón.
+Câu 40. Các khớp đốt bàn tay - đốt ngón tay là khớp hoạt dịch kiểu lồi cầu, cho phép thực hiện các cử động nào sau đây?
+A. Gấp, duỗi, giạng, khép và quay tròn
+B. Chỉ gấp và duỗi
+C. Chỉ xoay trục
+D. Chỉ trượt
+Đáp án: A
+Giải thích: "Các khớp đốt bàn tay - đốt ngón tay là các khớp hoạt dịch kiểu lồi cầu có hai trục chuyển động. [...] Các cử động là gấp, duỗi, giạng, khép và quay tròn".
+Phần III: Xương và Khớp của Chi Dưới
+Câu 41. Cấu trúc nào của xương chậu tiếp khớp với chỏm xương đùi để tạo thành khớp hông?
+A. Lỗ bịt
+B. Hố chậu
+C. Ổ cối
+D. Mào chậu
+Đáp án: C
+Giải thích: "Mặt ngoài của nó [xương chậu] có ổ cối sâu hình chén tiếp khớp với xương đùi".Ổ cối là một hố khớp sâu, được tạo nên bởi sự hợp nhất của ba xương: cánh chậu, ngồi và mu.
+Câu 42. Tình huống lâm sàng: Một phụ nữ 80 tuổi bị ngã, sau đó đau nhiều vùng hông và không thể đứng dậy. Chẩn đoán hình ảnh xác định gãy cổ xương đùi. Biến chứng muộn nguy hiểm nhất của loại gãy này là gì?
+A. Tổn thương thần kinh ngồi
+B. Thoái hóa khớp hông nhanh chóng
+C. Hoại tử vô khuẩn chỏm xương đùi
+D. Teo cơ tứ đầu đùi
+Đáp án: C
+Giải thích: Việc cấp máu cho chỏm xương đùi ở người lớn chủ yếu đến từ các động mạch mũ đùi đi ngược dòng trong bao khớp. Gãy cổ xương đùi có thể làm tổn thương các mạch máu này. Vai trò của nhánh động mạch trong dây chằng chỏm đùi: "Nếu dây chằng đứt, chỏm không còn nguồn nuôi dưỡng nào và trở nên bị hoại tử vô khuẩn".Mất nguồn cấp máu sẽ dẫn đến hoại tử (chết) mô xương, gọi là hoại tử vô khuẩn.
+Câu 43. So với chậu hông nam, đặc điểm nào sau đây là của chậu hông nữ, thích nghi cho quá trình sinh đẻ?
+A. Xương dày và nặng hơn
+B. Góc dưới mu hẹp hơn
+C. Eo chậu trên hình tim
+D. Các đường kính eo chậu lớn hơn và cung mu rộng hơn
+Đáp án: D
+Giải thích: "Chậu hông thể hiện đặc điểm giới tính rõ rệt: chậu hông nữ rộng và ngắn, các đường kính eo chậu trên lớn hơn nam. Cung mu và góc dưới mu của nữ rộng hơn nam".Những đặc điểm này tạo ra một đường sinh rộng rãi hơn.
+Câu 44. Đường ráp là một gờ xương nổi rõ ở mặt sau của xương nào và là nơi bám của nhiều cơ?
+A. Xương chày
+B. Xương mác
+C. Xương đùi
+D. Xương chậu
+Đáp án: C
+Giải thích: "bờ sau (ở giữa hai mặt sau ngoài và sau trong) nổi lên rõ rệt thành đường ráp với hai mép là mép ngoài và mép trong".Đây là một đặc điểm quan trọng của thân xương đùi, là nơi bám của các cơ khép và một phần cơ tứ đầu đùi.
+Câu 45. Tình huống lâm sàng: Một cầu thủ bóng đá bị một lực tác động mạnh từ phía ngoài vào gối đang trụ. Cầu thủ cảm thấy đau dữ dội mặt trong gối và khớp gối mất vững. Tổn thương dây chằng nào có khả năng xảy ra nhất?
+A. Dây chằng bên mác
+B. Dây chằng bắt chéo sau
+C. Dây chằng bên chày
+D. Dây chằng bánh chè
+Đáp án: C
+Giải thích: Dây chằng bên chày nằm ở mặt trong khớp gối, có chức năng chống lại lực bẻ vào trong - tức là lực tác động từ phía ngoài. "Một đòn đánh vào mặt ngoài gối có thể làm nó [dây chằng bên chày] bị đứt kèm theo rách sụn chêm trong".
+Câu 46. Chức năng chính của dây chằng bắt chéo trước (ACL) là gì?
+A. Ngăn cản sự dịch chuyển ra sau của xương chày
+B. Kháng lại sự dịch chuyển ra sau của xương đùi trên xương chày và tình trạng quá duỗi gối
+C. Giữ vững mặt trong khớp gối
+D. Giữ vững mặt ngoài khớp gối
+Đáp án: B
+Giải thích: "Nó [dây chằng bắt chéo trước] kháng lại sự dịch chuyển ra sau của xương đùi trên xương chày và tình trạng quá duỗi của khớp gối".Điều này tương đương với việc ngăn cản sự dịch chuyển ra trước của xương chày so với xương đùi. Khi dây chằng này đứt, người ta có thể thực hiện được nghiệm pháp "ngăn kéo trước" dương tính.
+Câu 47. Sụn chêm trong của khớp gối có đặc điểm nào sau đây?
+A. Hình gần tròn và di động hơn sụn chêm ngoài
+B. Dính chặt vào dây chằng bên mác
+C. Hình chữ C và dính chặt vào dây chằng bên chày
+D. Không dính vào bao khớp
+Đáp án: C
+Giải thích: "Sụn chêm trong hình chữ C, có bờ chu vi dính chặt vào dây chằng bên chày".Sự dính chặt này làm cho sụn chêm trong kém di động hơn và dễ bị tổn thương hơn khi có chấn thương xoay hoặc lực tác động vào mặt ngoài gối.
+Câu 48. Mắt cá trong là một phần của xương nào?
+A. Xương sên
+B. Xương gót
+C. Xương mác
+D. Xương chày
+Đáp án: D
+Giải thích: Đầu xa của xương chày có một mỏm nhô xuống ở mặt trong. "Mỏm nhô xuống dưới - trong của đầu này là mắt cá trong".
+Câu 49. Gãy Pott là một loại gãy xương - trật khớp cổ chân, thường xảy ra do cơ chế nào?
+A. Bàn chân bị vặn mạnh vào trong
+B. Bàn chân bị lộn rất mạnh ra ngoài
+C. Ngã từ trên cao xuống với gót chân tiếp đất
+D. Một lực tác động trực tiếp vào mu bàn chân
+Đáp án: B
+Giải thích: "Kiểu gãy Pott xảy ra khi bàn chân bị lộn rất mạnh ra ngoài. Khi đó, dây chằng delta bị kéo rất mạnh, làm gãy mắt cá trong. Xương sên sau đó chuyển dịch ra ngoài, làm gãy mắt cá ngoài, hoặc gãy xương mác ở trên khớp chày mác".
+Câu 50. Xương nào sau đây KHÔNG tham gia vào việc tạo thành gọng kìm (mộng) của khớp cổ chân?
+A. Xương chày
+B. Xương mác
+C. Xương sên
+D. Tất cả các xương trên đều tham gia
+Đáp án: C
+Giải thích: Gọng kìm (mộng) là cấu trúc do đầu dưới xương chày (trần và mắt cá trong) và đầu dưới xương mác (mắt cá ngoài) tạo thành. "Đầu dưới các xương chày và mác tạo nên một ổ sâu như một cái mộng để ròng rọc ở mặt trên xương sên lắp vào".Xương sên là xương được "kẹp" trong gọng kìm, chứ không phải là một phần của gọng kìm.
+Câu 51. Mỏm đỡ xương sên là một mỏm xương nhô ra ở mặt trong của xương nào?
+A. Xương sên
+B. Xương gót
+C. Xương thuyền
+D. Xương hộp
+Đáp án: B
+Giải thích: "Ở phần trước và trên của mặt trong [xương gót] có mỏm nhô ngang vào trong gọi là mỏm đỡ xương sên".Cấu trúc này có vai trò nâng đỡ một phần xương sên.
+Câu 52. Dây chằng nào của khớp hông được coi là yếu nhất và có vai trò chính là mang mạch máu nuôi chỏm xương đùi?
+A. Dây chằng chậu đùi
+B. Dây chằng mu đùi
+C. Dây chằng ngồi đùi
+D. Dây chằng chỏm đùi
+Đáp án: D
+Giải thích: "Dây chằng chỏm đùi [...] là một dây chằng yếu [...] Nó thường chứa một nhánh của động mạch bịt đến nuôi chỏm xương đùi. Vai trò chính của nó có lẽ là mang mạch máu chứ không phải là giữ khớp".
+Câu 53. Xương mác là một nơi quan trọng để lấy mảnh ghép xương có mạch nuôi. Ứng dụng lâm sàng phổ biến của kỹ thuật này là gì?
+A. Tái tạo khuyết xương hàm dưới sau cắt bỏ ung thư
+B. Thay khớp háng
+C. Nối gân gót
+D. Điều trị gãy xương chày
+Đáp án: A
+Giải thích: "Ví dụ sau cắt bỏ xương hàm dưới do ung thư, mảnh ghép xương mác, với những đoạn bẻ gập được, có thể tái tạo được thân và ngành hàm dưới bị cắt bỏ".
+Câu 54. Túi hoạt dịch nào sau đây KHÔNG thông với ổ khớp gối?
+A. Túi trên bánh chè
+B. Túi cơ khoeo
+C. Túi trước bánh chè dưới da
+D. Túi cơ bụng chân
+Đáp án: C
+Giải thích: Các túi hoạt dịch thông với ổ khớp gối (trên bánh chè, cơ khoeo, cơ bụng chân, cơ bán màng) và các túi không thông với ổ khớp, trong đó có "túi trước bánh chè dưới da (nằm giữa da và mặt trước xương bánh chè)".
+Câu 55. Lồi củ chày là nơi bám của cấu trúc nào?
+A. Gân cơ tứ đầu đùi
+B. Dây chằng bánh chè
+C. Dải chậu chày
+D. Gân cơ bán màng
+Đáp án: B
+Giải thích: "Dây chằng bánh chè [...] là phần tiếp tục của gân cơ tứ đầu, đi từ đỉnh xương bánh chè tới lồi củ chày".
+Câu 56. Khớp dưới sên là khớp giữa hai xương nào?
+A. Xương sên và xương chày
+B. Xương sên và xương gót
+C. Xương sên và xương thuyền
+D. Xương gót và xương hộp
+Đáp án: B
+Giải thích: Khớp dưới sên, hay khớp sên-gót, là khớp hoạt dịch giữa các mặt khớp ở mặt dưới xương sên và mặt trên xương gót. Nó cho phép các cử động lật trong và lật ngoài của bàn chân.
+Câu 57. Rãnh cho gân cơ mác dài nằm ở mặt dưới của xương nào?
+A. Xương chêm ngoài
+B. Xương thuyền
+C. Xương hộp
+D. Xương gót
+Đáp án: C
+Giải thích: "Ở mặt ngoài và mặt dưới [xương hộp] có một lồi củ và trước lồi củ này có rãnh cho gân cơ mác dài".
+Câu 58. Góc nghiêng cổ - thân của xương đùi có giá trị trung bình là bao nhiêu ở người trưởng thành?
+A. 90∘
+B. 110∘
+C. 135∘
+D. 160∘
+Đáp án: C
+Giải thích: "Góc nghiêng cổ - thân có giá trị trung bình là 135∘".Góc này rất quan trọng về mặt cơ học, giúp chi dưới có thể đu đưa tự do và truyền lực hiệu quả.
+Câu 59. Xương nào sau đây KHÔNG tiếp khớp với xương sên?
+A. Xương chày
+B. Xương mác
+C. Xương gót
+D. Xương hộp
+Đáp án: D
+Giải thích: Xương sên tiếp khớp với xương chày và mác ở trên (khớp cổ chân), xương gót ở dưới (khớp dưới sên), và xương thuyền ở trước. Xương hộp tiếp khớp với xương gót ở phía sau và các xương đốt bàn chân IV, V ở phía trước.
+Câu 60. Củ cơ khép là một mốc xương nằm ở đâu?
+A. Mặt trong lồi cầu trong xương đùi
+B. Mấu chuyển lớn xương đùi
+C. Ngành trên xương mu
+D. Lồi củ chày
+Đáp án: A
+Giải thích: "Ở sau - trên mỏm trên lồi cầu trong, tại bờ gần của mặt trong, có củ cơ khép, nơi bám của gân cơ khép lớn".
+Câu 61. Dây chằng chậu đùi có tác dụng chính là hạn chế cử động nào của khớp hông?
+A. Gấp quá mức
+B. Khép quá mức
+C. Xoay trong
+D. Duỗi quá mức
+Đáp án: D
+Giải thích: "Dây chằng này [chậu đùi] căng khi duỗi đùi và chống lại tình trạng quá duỗi đùi".Đây là một trong những dây chằng khỏe nhất cơ thể, giúp duy trì tư thế đứng thẳng mà không cần co cơ nhiều.
+Câu 62. Trong gãy xương - trật khớp cổ chân, dây chằng nào bị kéo căng mạnh khi bàn chân bị lộn ra ngoài, thường gây gãy mắt cá trong?
+A. Dây chằng bên (ngoài)
+B. Dây chằng sên mác trước
+C. Dây chằng delta (giữa)
+D. Dây chằng chày mác gian cốt
+Đáp án: C
+Giải thích: Dây chằng delta là một dây chằng rất khỏe ở mặt trong khớp cổ chân. "Khi đó, dây chằng delta bị kéo rất mạnh, làm gãy mắt cá trong" 1 trong cơ chế lộn ngoài của bàn chân.
+Câu 63. Khớp nào sau đây được xếp vào loại khớp chằng chày mác?
+A. Khớp chày mác trên
+B. Khớp chày mác dưới
+C. Khớp gối
+D. Khớp cổ chân
+Đáp án: B
+Giải thích: "Khớp chày mác dưới là khớp chằng chày mác giữa đầu dưới các xương chày và mác".Đây là một khớp sợi, cho phép cử động rất hạn chế nhưng rất quan trọng để giữ vững gọng kìm cổ chân.
+Câu 64. Khớp hông được mô tả là một khớp vững chắc. Yếu tố nào sau đây KHÔNG góp phần vào sự vững chắc của khớp hông?
+A. Ổ cối sâu
+B. Các dây chằng nội tại khỏe
+C. Sụn viền ổ cối
+D. Bao khớp rất lỏng lẻo
+Đáp án: D
+Giải thích: Khớp hông vững chắc do nhiều yếu tố: "các mặt khớp lồng tương đối sâu vào nhau, được giữ bằng một bao sợi đã khỏe lại có thêm các dây chằng nội tại tăng cường" và "sụn viền ổ cối [...] làm cho ổ cối sâu thêm".Bao khớp lỏng lẻo là đặc điểm của khớp vai, không phải khớp hông.
+Câu 65. Xương tam giác là một xương phụ có thể xuất hiện ở bàn chân, là do cấu trúc nào sau đây không dính liền với thân xương sên?
+A. Củ trong của mỏm sau xương sên
+B. Củ ngoài của mỏm sau xương sên
+C. Chỏm xương sên
+D. Cổ xương sên
+Đáp án: B
+Giải thích: "Trong quá trình cốt hóa, củ ngoài của mỏm sau xương sên có thể không dính liền với thân xương sên và trở thành một xương riêng gọi là xương tam giác".
+Phần IV: Xương và Khớp của Thân
+Câu 66. Đặc điểm giải phẫu nào là duy nhất và giúp nhận dạng một đốt sống cổ điển hình?
+A. Mỏm gai chẻ đôi
+B. Lỗ đốt sống hình tam giác
+C. Thân đốt sống nhỏ
+D. Lỗ ở mỏm ngang (lỗ ngang)
+Đáp án: D
+Giải thích: Mặc dù mỏm gai chẻ đôi, lỗ đốt sống hình tam giác và thân nhỏ là các đặc điểm thường thấy ở đốt sống cổ, nhưng đặc điểm xác định chắc chắn nhất là sự hiện diện của lỗ ngang. "Các đốt sống cổ là những đốt nhỏ nhất trong các đốt chuyển động được và được đặc trưng bởi lỗ ở những mỏm ngang".
+Câu 67. Đốt sống nào sau đây không có thân đốt sống và được gọi là đốt đội?
+A. Đốt cổ I (C1)
+B. Đốt cổ II (C2)
+C. Đốt cổ VII (C7)
+D. Đốt ngực I (T1)
+Đáp án: A
+Giải thích: "Đốt cổ I, đốt đội [...] không có một thân ở trung tâm vì chỗ lẽ ra là thân thì bị chiếm bởi răng đốt trục".Nó có cấu trúc hình vòng gồm hai khối bên nối với nhau bởi cung trước và cung sau.
+Câu 68. Đặc điểm nào giúp nhận dạng một đốt sống ngực điển hình?
+A. Lỗ đốt sống lớn, hình tam giác
+B. Mỏm gai ngắn, hình tứ giác
+C. Có các mặt khớp sườn trên thân và mỏm ngang
+D. Không có đĩa gian đốt sống
+Đáp án: C
+Giải thích: "Tất cả các thân đốt sống ngực có mặt khớp với chỏm sườn và tất cả các mỏm ngang đốt sống ngực, trừ 2 hoặc 3 mỏm dưới cùng có mặt khớp với củ xương sườn". Sự hiện diện của các mặt khớp sườn này là đặc điểm phân biệt chính của đốt sống ngực.
+Câu 69. Tình huống lâm sàng: Một người đàn ông 45 tuổi, làm công việc bốc vác, bị đau thắt lưng cấp tính sau khi cúi xuống nâng vật nặng. Cơn đau lan xuống mặt sau đùi và cẳng chân trái. Cơ chế có khả năng nhất gây ra triệu chứng này là gì?
+A. Trượt đốt sống thắt lưng
+B. Gãy lún thân đốt sống
+C. Thoát vị nhân tủy của đĩa gian đốt sống chèn ép rễ thần kinh
+D. Viêm khớp mỏm khớp
+Đáp án: C
+Giải thích: Đĩa gian đốt sống gồm nhân tủy ở giữa và vòng sợi bao quanh. Khi có áp lực lớn, vòng sợi có thể bị rách, làm cho nhân tủy thoát ra ngoài, thường là theo hướng sau-bên do dây chằng dọc sau hẹp hơn. "Nhân tuỷ là một khối chất nhầy có thể dịch chuyển trong vòng sợi dưới lực ép giữa hai thân đốt sống".Sự thoát vị này chèn ép vào rễ thần kinh sống tại lỗ gian đốt sống, gây ra triệu chứng đau lan theo rễ.
+Câu 70. Dây chằng vàng là các dây chằng có tính đàn hồi cao, nối giữa các cấu trúc nào của các đốt sống liền kề?
+A. Các mỏm gai
+B. Các mỏm ngang
+C. Các thân đốt sống
+D. Các mảnh cung đốt sống
+Đáp án: D
+Giải thích: "Các dây chằng vàng cấu tạo hoàn toàn bằng mô chun, chạy giữa các mảnh kề nhau và gần như lấp kín khoang liên mảnh".Tính đàn hồi của chúng giúp duy trì tư thế thẳng và hỗ trợ duỗi cột sống.
+Câu 71. Xương cùng được tạo thành do sự dính liền của 5 đốt sống cùng. Mào cùng giữa tương ứng với sự dính liền của cấu trúc nào?
+A. Các mỏm gai
+B. Các mỏm ngang
+C. Các mỏm khớp
+D. Các thân đốt sống
+Đáp án: A
+Giải thích: "Trên đường giữa mặt lưng hay mặt sau nhô lên một mào cùng giữa, một mào gián đoạn với 4 củ gai, nơi dính nhau của các mỏm gai xương cùng".
+Câu 72. Góc ức là một mốc giải phẫu quan trọng trên lồng ngực, tương ứng với vị trí khớp của sụn sườn nào?
+A. Sụn sườn I
+B. Sụn sườn II
+C. Sụn sườn V
+D. Sụn sườn VII
+Đáp án: B
+Giải thích: Góc ức là nơi tiếp khớp giữa cán ức và thân ức. "Trên mỗi bờ bên [thân ức], tại góc trên có một khuyết nhỏ tiếp khớp với một phần của sụn sườn II".Đây là một mốc quan trọng để xác định các khoang gian sườn.
+Câu 73. Các xương sườn từ VIII đến X được gọi là xương sườn giả vì sao?
+A. Chúng không tiếp khớp với cột sống
+B. Chúng không có sụn sườn
+C. Sụn sườn của chúng không khớp trực tiếp với xương ức mà nối với sụn sườn bên trên
+D. Chúng rất ngắn và không bảo vệ được các tạng
+Đáp án: C
+Giải thích: "Năm đôi còn lại là các xương sườn giả: sụn của các xương sườn VIII tới X thường tiếp nối với sụn của xương sườn nằm ngay trên".Chỉ 7 đôi sườn đầu tiên (sườn thật) có sụn sườn khớp trực tiếp với xương ức.
+Câu 74. Rãnh sườn, nơi có bó mạch-thần kinh gian sườn đi qua, nằm ở vị trí nào trên một xương sườn điển hình?
+A. Bờ trên
+B. Mặt ngoài
+C. Bờ dưới của mặt trong
+D. Củ sườn
+Đáp án: C
+Giải thích: "Thân xương sườn lồi ở mặt ngoài và có rãnh sườn ở mặt trong gần bờ dưới".Vị trí này giúp bảo vệ bó mạch-thần kinh khỏi các chấn thương trực tiếp.
+Câu 75. Eo chậu trên, là ranh giới giữa chậu hông lớn và chậu hông bé, được tạo bởi ụ nhô xương cùng và cấu trúc nào sau đây?
+A. Các đường mông
+B. Các đường tận cùng 
+C. Các ngành ngồi - mu
+D. Các gai ngồi
+Đáp án: B
+Giải thích: "Eo chậu trên, hay đường vào chậu, là một vành xương tròn hoặc bầu dục do ụ nhô xương cùng ở sau và các đường tận cùng ở hai bên tạo nên. Mỗi đường tận cùng bao gồm đường cung xương chậu, lược xương mu và mào mu".
+Câu 76. Đốt sống thắt lưng được phân biệt với các đốt sống khác bởi đặc điểm nào?
+A. Có lỗ ngang và mỏm gai chẻ đôi
+B. Có mặt khớp sườn và mỏm gai dài, dốc
+C. Thân lớn, không có mặt khớp sườn và không có lỗ ngang
+D. Thân nhỏ, không có mỏm gai
+Đáp án: C
+Giải thích: "Năm đốt sống thắt lưng được phân biệt với đốt sống các đoạn khác bởi kích thước lớn của chúng và sự vắng mặt của các mặt khớp sườn và các lỗ ngang".
+Câu 77. Lỗ gian đốt sống, nơi dây thần kinh sống đi ra, được giới hạn ở phía sau bởi cấu trúc nào?
+A. Đĩa gian đốt sống
+B. Thân đốt sống
+C. Bao khớp của khớp giữa các mỏm khớp
+D. Dây chằng dọc sau
+Đáp án: C
+Giải thích: "Tham gia vào bờ của lỗ gian đốt sống còn có mặt sau bên của các thân đốt sống và đĩa gian đốt sống ở trước cùng bao khớp của khớp giữa các mỏm khớp ở sau".
+Câu 78. Xương sườn I có đặc điểm gì khác biệt so với một xương sườn điển hình?
+A. Có hai mặt trên và dưới, và hai bờ ngoài và trong
+B. Dài hơn và cong ít hơn
+C. Có hai mặt khớp trên chỏm sườn
+D. Không có rãnh sườn
+Đáp án: A
+Giải thích: "Là xương ngắn và cong nhất, xương sườn 1 có hai mặt trên và dưới, hai bờ ngoài và trong".Các xương sườn điển hình có mặt ngoài và trong, bờ trên và dưới.
+Câu 79. Khớp giữa các mỏm khớp của cột sống thuộc loại khớp nào?
+A. Khớp sợi
+B. Khớp sụn trong
+C. Khớp sụn sợi
+D. Khớp hoạt dịch
+Đáp án: D
+Giải thích: "Các mỏm khớp của các đốt sống liền kề nhau tạo nên các khớp hoạt dịch mỏm khớp [...] Những khớp này cho phép một mức cử động giới hạn giữa các đốt sống".
+Câu 80. Mỏm mũi kiếm là phần dưới cùng của xương nào?
+A. Xương cùng
+B. Xương chậu
+C. Xương ức
+D. Xương sườn XII
+Đáp án: C
+Giải thích: "Xương ức bao gồm, từ trên xuống, cán ức, thân ức và mỏm mũi kiếm".
+Câu 81. Lỗ cùng nằm ở mặt sau xương cùng là do sự không dính lại của cấu trúc nào ở đốt sống cùng V?
+A. Thân
+B. Cuống
+C. Mảnh
+D. Mỏm ngang
+Đáp án: C
+Giải thích: "Lỗ này được tạo ra là do các mảnh của đốt sống cùng V không dính được với nhau trên đường giữa, làm cho mặt sau của thân đốt sống cùng V lộ ra trên mặt sau của xương cùng".
+Câu 82. Đường kính nào của eo trên có ý nghĩa quan trọng nhất trong sản khoa vì là đường kính trước sau nhỏ nhất mà thai nhi phải vượt qua?
+A. Đường kính liên hợp thực
+B. Đường kính liên hợp sản khoa
+C. Đường kính liên hợp xiên
+D. Đường kính ngang giải phẫu
+Đáp án: B
+Giải thích: "Đường kính liên hợp sản khoa được đo từ giữa ụ nhô tới điểm lồi nhất trên mặt sau khớp mu [...] Đây là đường kính trước sau nhỏ nhất, có ý nghĩa với sự lọt của thai lúc đẻ".
+Câu 83. Đốt trục (C2) có một mỏm xương đặc trưng nhô lên từ thân, đóng vai trò là trục xoay cho đốt đội. Mỏm đó là gì?
+A. Mỏm gai
+B. Mỏm ngang
+C. Răng 
+D. Mỏm khớp trên
+Đáp án: C
+Giải thích: "Đốt trục đóng vai trò như một trục để xoay đốt đội và đầu quanh mỏm răng khỏe của nó, một mỏm nhô lên từ mặt trên của thân".
+Câu 84. Các xương sườn cụt  là các xương sườn nào?
+A. VIII và IX
+B. IX và X
+C. X và XI
+D. XI và XII
+Đáp án: D
+Giải thích: "đầu trước của các xương sườn XI và XII tự do và được gọi là các xương sườn cụt".
+Câu 85. Dây chằng nào chạy dọc mặt trước các thân đốt sống từ đốt đội đến xương cùng?
+A. Dây chằng dọc sau
+B. Dây chằng vàng
+C. Dây chằng trên gai
+D. Dây chằng dọc trước
+Đáp án: D
+Giải thích: "Dây chằng dọc trước nằm ở mặt trước các thân đốt sống, đi từ đốt đội tới phần trên mặt trước xương cùng".
+Phần V: Xương và Khớp của Sọ
+Câu 86. Tình huống lâm sàng: Một bệnh nhân bị chấn thương vùng thái dương (điểm pterion). Vài giờ sau, bệnh nhân mất ý thức. Chụp CT sọ não cho thấy một khối máu tụ hình thấu kính lồi chèn ép nhu mô não. Tổn thương mạch máu nào có khả năng nhất gây ra tình trạng này?
+A. Động mạch cảnh trong
+B. Động mạch đốt sống
+C. Xoang tĩnh mạch dọc trên
+D. Động mạch màng não giữa
+Đáp án: D
+Giải thích: Điểm pterion là vùng xương sọ mỏng ở thái dương. Ngay bên dưới nó, ở mặt trong xương, là đường đi của động mạch màng não giữa. "Mặt trong lõm [của phần trai xương thái dương], có rãnh cho động mạch màng não giữa".Gãy xương tại pterion rất dễ làm rách động mạch này, gây chảy máu ngoài màng cứng, một cấp cứu ngoại thần kinh.
+Câu 87. Các dây thần kinh sọ III (vận nhãn), IV (ròng rọc), VI (vận nhãn ngoài) và nhánh mắt của thần kinh V (V1) cùng đi qua lỗ nào ở nền sọ để vào ổ mắt?
+A. Ống thị giác
+B. Khe ổ mắt trên
+C. Lỗ tròn
+D. Lỗ bầu dục
+Đáp án: B
+Giải thích: "Hai cánh [lớn và nhỏ của xương bướm] cùng với thân bướm giới hạn nên khe ổ mắt trên, nơi đi qua của các thần kinh VI, III, IV và V1".
+Câu 88. Khớp thái dương - hàm dưới là một khớp hoạt dịch phức tạp. Cấu trúc nào xen giữa chỏm xương hàm dưới và hố hàm dưới của xương thái dương, chia ổ khớp thành hai khoang riêng biệt?
+A. Sụn viền
+B. Đệm mỡ
+C. Đĩa khớp
+D. Dây chằng vòng
+Đáp án: C
+Giải thích: "Xen giữa mặt khớp của hai xương là một tấm sụn - sợi gọi là đĩa khớp. [...] đĩa khớp chia ổ khớp thành hai khoang: khoang thái dương - đĩa khớp và khoang đĩa khớp - hàm dưới".
+Câu 89. Lỗ tĩnh mạch cảnh là nơi đi qua của tĩnh mạch cảnh trong và ba dây thần kinh sọ nào?
+A. V, VI, VII
+B. VII, VIII, IX
+C. IX, X, XI
+D. X, XI, XII
+Đáp án: C
+Giải thích: Lỗ tĩnh mạch cảnh được hình thành giữa xương thái dương và xương chẩm. Đây là nơi đi qua của nhiều cấu trúc quan trọng: "nơi đi qua của tĩnh mạch cảnh trong, TK thiệt hầu (IX), TK lang thang (X), TK phụ (XI)".
+Câu 90. Mào gà, nơi bám của liềm đại não, là một mỏm xương nhô lên từ xương nào?
+A. Xương trán
+B. Xương bướm
+C. Xương sàng
+D. Xương chẩm
+Đáp án: C
+Giải thích: "Giữa mặt trên của mảnh sàng [xương sàng] nhô lên một mỏm hình tam giác gọi là mào gà".
+Câu 91. Tình huống lâm sàng: Một bệnh nhân bị gãy nền sọ qua phần đá của xương thái dương. Bệnh nhân có biểu hiện liệt mặt cùng bên và mất thính giác. Tổn thương này có khả năng liên quan đến các cấu trúc đi qua lỗ nào?
+A. Lỗ gai
+B. Lỗ bầu dục
+C. Ống tai trong
+D. Lỗ tĩnh mạch cảnh
+Đáp án: C
+Giải thích: Phần đá xương thái dương chứa các cấu trúc của tai. "Tại mặt này [mặt sau phần đá] có lỗ và ống tai trong, nơi các thần kinh sọ VII [thần kinh mặt] và VIII [thần kinh tiền đình-ốc tai] đi qua".Gãy xương ở vị trí này có thể làm tổn thương cả hai dây thần kinh này.
+Câu 92. Xương nào sau đây tạo nên phần trên của vách mũi?
+A. Xương lá mía
+B. Mảnh thẳng đứng của xương sàng
+C. Xương khẩu cái
+D. Xương hàm trên
+Đáp án: B
+Giải thích: Vách mũi được tạo bởi nhiều thành phần. "Mảnh thẳng đứng [của xương sàng] đi xuống trên đường giữa và tạo nên phần trên vách mũi".Xương lá mía tạo phần sau-dưới.
+Câu 93. Cung gò má được tạo nên bởi sự tiếp khớp của mỏm thái dương của xương gò má và cấu trúc nào?
+A. Mỏm trâm của xương thái dương
+B. Mỏm chũm của xương thái dương
+C. Mỏm gò má của xương thái dương
+D. Củ khớp của xương thái dương
+Đáp án: C
+Giải thích: "Phần dưới của trai thái dương tách ra mỏm gò má chạy ra trước tiếp khớp với mỏm thái dương của xương gò má; mỏm của hai xương cùng nhau tạo nên cung gò má".
+Câu 94. Động tác đưa hàm dưới ra trước chủ yếu được thực hiện bởi sự co của cơ nào?
+A. Cơ cắn
+B. Cơ thái dương (các sợi sau)
+C. Cơ chân bướm trong
+D. Cơ chân bướm ngoài
+Đáp án: D
+Giải thích: "Động tác này [đưa hàm dưới ra trước] xảy ra khi cơ chân bướm ngoài ở cả hai bên cùng co với sự hỗ trợ của hai cơ chân bướm trong".Cơ chân bướm ngoài kéo chỏm xương hàm dưới và đĩa khớp ra trước.
+Câu 95. Lỗ lớn xương chẩm là nơi đi qua của hành não và các cấu trúc mạch máu, thần kinh nào sau đây?
+A. Động mạch cảnh trong và thần kinh lang thang (X)
+B. Động mạch đốt sống và rễ tủy của thần kinh phụ (XI)
+C. Tĩnh mạch cảnh trong và thần kinh hạ thiệt (XII)
+D. Xoang sigma và thần kinh thiệt hầu (IX)
+Đáp án: B
+Giải thích: Lỗ lớn là lỗ lớn nhất của sọ, là nơi thông thương giữa khoang sọ và ống sống. Các cấu trúc đi qua bao gồm "hành não liên tiếp với tuỷ sống", động mạch đốt sống và rễ tủy của thần kinh phụ (XI).
+Câu 96. Xương nào tạo nên phần lớn khẩu cái cứng (vòm miệng)?
+A. Xương khẩu cái
+B. Xương hàm trên
+C. Xương lá mía
+D. Xương bướm
+Đáp án: B
+Giải thích: Khẩu cái cứng được tạo bởi hai xương. "Mỏm khẩu cái [của xương hàm trên] tạo nên 3/4 trước khẩu cái cứng".Phần sau được tạo bởi mảnh ngang của xương khẩu cái.
+Câu 97. Hố tuyến lệ, nơi chứa túi lệ, được giới hạn bởi mào lệ trước của xương hàm trên và mào lệ sau của xương nào?
+A. Xương mũi
+B. Xương lệ
+C. Xương sàng
+D. Xương trán
+Đáp án: B
+Giải thích: "Mào lệ sau xương lệ cùng với mào lệ trước của mỏm trán xương hàm trên giới hạn nên hố lệ, nơi mà túi lệ nằm".
+Câu 98. Lỗ tròn của xương bướm là nơi đi qua của nhánh nào của thần kinh sinh ba (V)?
+A. Nhánh mắt (V1)
+B. Nhánh hàm trên (V2)
+C. Nhánh hàm dưới (V3)
+D. Cả ba nhánh trên
+Đáp án: B
+Giải thích: Cánh lớn xương bướm có ba lỗ quan trọng cho các nhánh của thần kinh sinh ba. "lỗ tròn là nơi đi qua của thần kinh hàm trên; lỗ bầu dục là nơi đi qua của thần kinh hàm dưới".Nhánh mắt (V1) đi qua khe ổ mắt trên.
+Câu 99. Xương móng là một xương đặc biệt vì sao?
+A. Nó là xương duy nhất được hình thành từ cốt hóa nội màng
+B. Nó không tiếp khớp trực tiếp với bất kỳ xương nào khác
+C. Nó là xương nhỏ nhất trong cơ thể
+D. Nó không có tủy xương
+Đáp án: B
+Giải thích: Xương móng là một xương hình móng ngựa nằm ở vùng cổ. Đặc điểm độc đáo của nó là "một xương rời [...] nằm trong các mô mềm của vùng cổ".Nó được treo bởi các cơ và dây chằng, không tạo khớp trực tiếp với các xương khác của bộ xương.
+Câu 100. Khớp đội - chẩm là khớp hoạt dịch kiểu lồi cầu, cho phép thực hiện các cử động chính nào của đầu?
+A. Gấp và duỗi (gật đầu)
+B. Xoay (lắc đầu)
+C. Chỉ nghiêng bên
+D. Trượt ra trước và sau
+Đáp án: A
+Giải thích: "Khớp đội - chẩm là khớp lồi cầu giữa các mặt khớp trên của đốt đội và các lồi cầu xương chẩm. Khớp này cho phép gấp, duỗi và nghiêng đầu sang hai bên".Cử động gật đầu "yes" xảy ra chủ yếu tại khớp này. Cử động xoay "no" xảy ra tại khớp đội-trục bên dưới.
+`;
+
+        function parseQuizData(text) {
+            const lines = text.split('\n').map(l => l.replace('\r', '').trim()).filter(l => l);
+            const questions = [];
+            let currentQ = null;
+
+            for (let i = 0; i < lines.length; i++) {
+                const line = lines[i];
+                if (line.startsWith('Câu ')) {
+                    if (currentQ && currentQ.options.A && currentQ.answer) {
+                        questions.push(currentQ);
+                    }
+                    const numMatch = line.match(/Câu (\d+)\./);
+                    const id = numMatch ? numMatch[1] : (questions.length + 1).toString();
+                    const qText = line.substring(line.indexOf('.') + 1).trim();
+                    currentQ = { id, question: qText, options: {}, answer: '' };
+                } else if (line.startsWith('A. ') && currentQ) {
+                    currentQ.options['A'] = line.substring(3).trim();
+                } else if (line.startsWith('B. ') && currentQ) {
+                    currentQ.options['B'] = line.substring(3).trim();
+                } else if (line.startsWith('C. ') && currentQ) {
+                    currentQ.options['C'] = line.substring(3).trim();
+                } else if (line.startsWith('D. ') && currentQ) {
+                    currentQ.options['D'] = line.substring(3).trim();
+                } else if (line.startsWith('Đáp án:') && currentQ) {
+                    currentQ.answer = line.replace('Đáp án:', '').trim();
+                } else if (currentQ && !currentQ.options['A'] && !line.startsWith('Giải thích') && !line.startsWith('Phần')) {
+                    currentQ.question += ' ' + line;
+                }
+            }
+            if (currentQ && currentQ.options.A && currentQ.answer) {
+                questions.push(currentQ);
+            }
+            return questions;
+        }
+
+        function App() {
+            const [appState, setAppState] = useState('intro');
+            const [questions, setQuestions] = useState([]);
+            const [currentIndex, setCurrentIndex] = useState(0);
+            const [answers, setAnswers] = useState({});
+            const [flagged, setFlagged] = useState(new Set());
+            const [timeRemaining, setTimeRemaining] = useState(90 * 60);
+            const [showMatrix, setShowMatrix] = useState(false);
+
+            useEffect(() => {
+                const parsed = parseQuizData(rawQuizData);
+                setQuestions(parsed);
+            }, []);
+
+            useEffect(() => {
+                let timer;
+                if (appState === 'quiz' && timeRemaining > 0) {
+                    timer = setInterval(() => {
+                        setTimeRemaining(prev => prev - 1);
+                    }, 1000);
+                } else if (timeRemaining <= 0 && appState === 'quiz') {
+                    submitQuiz();
+                }
+                return () => clearInterval(timer);
+            }, [appState, timeRemaining]);
+
+            const formatTime = (seconds) => {
+                const h = Math.floor(seconds / 3600);
+                const m = Math.floor((seconds % 3600) / 60);
+                const s = seconds % 60;
+                if (h > 0) return h + ":" + m.toString().padStart(2, '0') + ":" + s.toString().padStart(2, '0');
+                return m.toString().padStart(2, '0') + ":" + s.toString().padStart(2, '0');
+            };
+
+            const startQuiz = () => {
+                setAppState('quiz');
+                setAnswers({});
+                setFlagged(new Set());
+                setTimeRemaining(90 * 60);
+                setCurrentIndex(0);
+            };
+
+            const restartQuiz = () => {
+                setAppState('intro');
+                setAnswers({});
+                setFlagged(new Set());
+                setTimeRemaining(90 * 60);
+                setCurrentIndex(0);
+                setShowMatrix(false);
+            };
+
+            const submitQuiz = () => {
+                setAppState('result');
+                setCurrentIndex(0);
+                setShowMatrix(false);
+            };
+
+            const toggleFlag = () => {
+                const newFlagged = new Set(flagged);
+                if (newFlagged.has(currentIndex)) {
+                    newFlagged.delete(currentIndex);
+                } else {
+                    newFlagged.add(currentIndex);
+                }
+                setFlagged(newFlagged);
+            };
+
+            const handleSelectAnswer = (optionKey) => {
+                if (appState !== 'quiz') return;
+                if (answers[currentIndex]) return;
+                setAnswers(prev => ({
+                    ...prev,
+                    [currentIndex]: optionKey
+                }));
+            };
+
+            const calculateScore = () => {
+                let correct = 0;
+                questions.forEach((q, index) => {
+                    if (answers[index] === q.answer) correct++;
+                });
+                return correct;
+            };
+
+            if (appState === 'intro') {
+                return (
+                    <div className="min-h-screen bg-slate-50 text-slate-900 flex flex-col items-center justify-center p-4">
+                        <div className="max-w-2xl w-full bg-white rounded-2xl shadow-xl overflow-hidden border border-teal-100">
+                            <div className="bg-teal-700 p-8 flex flex-col items-center text-white">
+                                <div className="bg-white/20 p-5 rounded-full mb-4">
+                                    <i className="fa-solid fa-stethoscope text-5xl text-teal-50"></i>
+                                </div>
+                                <h1 className="text-2xl md:text-3xl font-bold text-center mb-2">PHẦN 1 CÂU HỎI TRẮC NGHIỆM GIẢI PHẪU HỆ XƯƠNG - KHỚP</h1>
+                                <p className="text-teal-100 text-lg font-medium">TÀI LIỆU ĐƯỢC BIÊN SOẠN BỞI TEAMDRCAT</p>
+                            </div>
+                            <div className="p-8">
+                                <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
+                                    <div className="flex items-center gap-4 bg-slate-50 p-4 rounded-xl border border-slate-100">
+                                        <div className="bg-blue-100 p-3 rounded-lg text-blue-600"><i className="fa-solid fa-list-check text-2xl"></i></div>
+                                        <div>
+                                            <p className="text-sm text-slate-500 font-medium">Tổng số câu hỏi</p>
+                                            <p className="text-xl font-bold text-slate-800">{questions.length} câu</p>
+                                        </div>
+                                    </div>
+                                    <div className="flex items-center gap-4 bg-slate-50 p-4 rounded-xl border border-slate-100">
+                                        <div className="bg-orange-100 p-3 rounded-lg text-orange-600"><i className="fa-solid fa-clock text-2xl"></i></div>
+                                        <div>
+                                            <p className="text-sm text-slate-500 font-medium">Thời gian làm bài</p>
+                                            <p className="text-xl font-bold text-slate-800">90 Phút</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div className="bg-teal-50 rounded-xl p-5 mb-8 border border-teal-100 flex items-start gap-4 text-teal-800">
+                                    <i className="fa-solid fa-circle-exclamation shrink-0 mt-1 text-xl"></i>
+                                    <div className="text-sm">
+                                        <p className="font-semibold mb-1">Quy chế thi:</p>
+                                        <ul className="list-disc pl-5 space-y-1">
+                                            <li>Mỗi câu hỏi chỉ có 1 phương án đúng duy nhất.</li>
+                                            <li>Bạn có thể chọn đánh dấu (Flag) những câu chưa chắc chắn để xem lại.</li>
+                                            <li>Hệ thống sẽ tự động thu bài khi hết giờ. Điểm được tính trên số câu đúng.</li>
+                                        </ul>
+                                    </div>
+                                </div>
+
+                                <button 
+                                    onClick={startQuiz}
+                                    disabled={questions.length === 0}
+                                    className="w-full bg-teal-600 hover:bg-teal-700 text-white text-lg font-bold py-4 rounded-xl transition-all shadow-lg hover:shadow-teal-600/30 flex items-center justify-center gap-3 disabled:opacity-50"
+                                >
+                                    <i className="fa-solid fa-heart-pulse text-2xl"></i>
+                                    Bắt Đầu Làm Bài Ngay
+                                </button>
+                                <div className="mt-6 text-center text-slate-400 text-sm font-medium">
+                                    TÀI LIỆU ĐƯỢC BIÊN SOẠN BỞI TEAMDRCAT
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                );
+            }
+
+            const currentQ = questions[currentIndex];
+            const isResult = appState === 'result';
+
+            return (
+                <div className="min-h-screen bg-slate-100 flex flex-col md:flex-row">
+                    
+                    {showMatrix && (
+                        <div className="fixed inset-0 bg-slate-900/50 z-20 md:hidden" onClick={() => setShowMatrix(false)}></div>
+                    )}
+
+                    <aside className={
+                        "fixed md:sticky top-0 right-0 h-screen w-80 bg-white border-l border-slate-200 shadow-2xl md:shadow-none z-30 " +
+                        "flex flex-col transition-transform duration-300 ease-in-out " +
+                        (showMatrix ? "translate-x-0 " : "translate-x-full md:translate-x-0 ") +
+                        "md:order-2"
+                    }>
+                        <div className="p-5 border-b border-slate-100 bg-white flex justify-between items-center">
+                            <h2 className="font-bold text-slate-800 flex items-center gap-2">
+                                <i className="fa-solid fa-book-open text-xl text-teal-600"></i>
+                                Danh sách câu hỏi
+                            </h2>
+                            <button className="md:hidden text-slate-400" onClick={() => setShowMatrix(false)}>
+                                <i className="fa-solid fa-circle-xmark text-2xl"></i>
+                            </button>
+                        </div>
+                        
+                        <div className="flex-1 overflow-y-auto p-4">
+                            <div className="grid grid-cols-5 gap-2">
+                                {questions.map((q, i) => {
+                                    let btnStyle = "bg-slate-100 text-slate-600 border border-slate-200 hover:bg-slate-200";
+                                    const hasAnswered = !!answers[i];
+                                    const isCorrect = answers[i] === q.answer;
+                                    
+                                    if (isResult || hasAnswered) {
+                                        if (!hasAnswered) btnStyle = "bg-slate-100 text-slate-400 border-dashed border-slate-300";
+                                        else if (isCorrect) btnStyle = "bg-green-100 text-green-700 border-green-300";
+                                        else btnStyle = "bg-red-100 text-red-700 border-red-300";
+                                        
+                                        if (currentIndex === i && !isResult) btnStyle += " ring-2 ring-teal-500 ring-offset-2";
+                                    } else {
+                                        if (currentIndex === i) btnStyle = "bg-teal-600 text-white shadow-md";
+                                    }
+
+                                    if (flagged.has(i)) btnStyle += " ring-2 ring-orange-500 ring-offset-1";
+
+                                    return (
+                                        <button
+                                            key={i}
+                                            onClick={() => {
+                                                setCurrentIndex(i);
+                                                if(window.innerWidth < 768) setShowMatrix(false);
+                                            }}
+                                            className={"h-10 w-full rounded-lg text-sm font-semibold transition-all " + btnStyle}
+                                        >
+                                            {q.id}
+                                        </button>
+                                    );
+                                })}
+                            </div>
+                        </div>
+
+                        <div className="p-5 bg-slate-50 border-t border-slate-200">
+                            {!isResult ? (
+                                <React.Fragment>
+                                    <div className="flex items-center gap-3 text-sm text-slate-600 mb-4 flex-wrap">
+                                        <div className="flex items-center gap-1"><div className="w-4 h-4 rounded-full bg-teal-100 border border-teal-300"></div> Đã làm</div>
+                                        <div className="flex items-center gap-1"><div className="w-4 h-4 rounded-full bg-slate-100 border border-slate-200"></div> Chưa làm</div>
+                                        <div className="flex items-center gap-1"><div className="w-4 h-4 rounded-full bg-slate-100 ring-2 ring-orange-400"></div> Cờ</div>
+                                    </div>
+                                    <button 
+                                        onClick={submitQuiz}
+                                        className="w-full bg-slate-800 hover:bg-slate-900 text-white font-bold py-3 rounded-xl flex items-center justify-center gap-2 transition-colors"
+                                    >
+                                        <i className="fa-solid fa-paper-plane text-lg"></i> Nộp Bài Thi
+                                    </button>
+                                </React.Fragment>
+                            ) : (
+                                <button 
+                                    onClick={restartQuiz}
+                                    className="w-full bg-teal-600 hover:bg-teal-700 text-white font-bold py-3 rounded-xl flex items-center justify-center gap-2 transition-colors"
+                                >
+                                    <i className="fa-solid fa-rotate-right text-lg"></i> Làm Lại Bài Thi
+                                </button>
+                            )}
+                        </div>
+                    </aside>
+
+                    <main className="flex-1 flex flex-col h-screen overflow-y-auto md:order-1 relative">
+                        <header className="bg-white px-6 py-4 shadow-sm sticky top-0 z-10 flex items-center justify-between">
+                            <div className="flex items-center gap-3">
+                                <div className="bg-teal-100 p-2 rounded-lg text-teal-700 hidden sm:block">
+                                    <i className="fa-solid fa-stethoscope text-2xl"></i>
+                                </div>
+                                <div>
+                                    <h1 className="font-bold text-slate-800 line-clamp-1">PHẦN 1 CÂU HỎI TRẮC NGHIỆM GIẢI PHẪU HỆ XƯƠNG - KHỚP</h1>
+                                    <p className="text-xs text-slate-500">TÀI LIỆU ĐƯỢC BIÊN SOẠN BỞI TEAMDRCAT</p>
+                                </div>
+                            </div>
+
+                            <div className="flex items-center gap-4">
+                                {!isResult && (
+                                    <div className="flex items-center gap-2 bg-slate-100 px-4 py-2 rounded-full font-mono text-slate-700 border border-slate-200">
+                                        <i className={"fa-solid fa-clock text-lg " + (timeRemaining < 300 ? "text-red-500 animate-pulse" : "text-slate-500")}></i>
+                                        <span className={timeRemaining < 300 ? "text-red-600 font-bold" : "font-semibold"}>
+                                            {formatTime(timeRemaining)}
+                                        </span>
+                                    </div>
+                                )}
+                                <button 
+                                    className="md:hidden bg-teal-100 text-teal-700 p-2 rounded-lg"
+                                    onClick={() => setShowMatrix(true)}
+                                >
+                                    <i className="fa-solid fa-list-check text-xl"></i>
+                                </button>
+                            </div>
+                        </header>
+
+                        <div className="flex-1 p-4 sm:p-8 max-w-4xl mx-auto w-full">
+                            
+                            {isResult && currentIndex === 0 && (
+                                <div className="bg-white rounded-2xl shadow-sm border border-slate-200 p-8 mb-8 text-center animate-in fade-in slide-in-from-bottom-4">
+                                    <i className="fa-solid fa-shield-halved text-6xl mx-auto text-teal-500 mb-4 block"></i>
+                                    <h2 className="text-2xl font-bold text-slate-800 mb-4">Đã Hoàn Thành Bài Thi!</h2>
+                                    
+                                    <div className="mb-8 inline-block bg-gradient-to-r from-teal-50 to-emerald-50 text-teal-800 px-6 py-4 rounded-2xl border border-teal-100 shadow-sm">
+                                        <p className="font-bold text-lg">🎉 Chúc mừng bạn đã hoàn thành bài test!</p>
+                                        <p className="text-teal-600 font-medium mt-1">Bạn đã rất nỗ lực luyện tập, hãy cố gắng phát huy nhé.</p>
+                                    </div>
+
+                                    <div className="flex justify-center items-end gap-2 mb-6">
+                                        <span className="text-6xl font-black text-teal-600">{calculateScore()}</span>
+                                        <span className="text-2xl font-bold text-slate-400 mb-2">/ {questions.length}</span>
+                                    </div>
+                                    <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 justify-center max-w-2xl mx-auto">
+                                        <div className="text-center bg-green-50 p-3 rounded-xl">
+                                            <p className="text-sm text-slate-500">Số câu đúng</p>
+                                            <p className="text-2xl font-bold text-green-600">{calculateScore()}</p>
+                                        </div>
+                                        <div className="text-center bg-red-50 p-3 rounded-xl">
+                                            <p className="text-sm text-slate-500">Số câu sai</p>
+                                            <p className="text-2xl font-bold text-red-600">{Object.keys(answers).length - calculateScore()}</p>
+                                        </div>
+                                        <div className="text-center bg-slate-50 p-3 rounded-xl">
+                                            <p className="text-sm text-slate-500">Chưa làm</p>
+                                            <p className="text-2xl font-bold text-slate-400">{questions.length - Object.keys(answers).length}</p>
+                                        </div>
+                                        <div className="text-center bg-orange-50 p-3 rounded-xl border border-orange-200">
+                                            <p className="text-sm text-slate-500">Đã đánh dấu</p>
+                                            <p className="text-2xl font-bold text-orange-500">{flagged.size}</p>
+                                        </div>
+                                    </div>
+                                    <div className="mt-8 pt-8 border-t border-slate-100">
+                                        <p className="text-slate-600 mb-4 font-medium">Bạn có thể xem giải thích đáp án chi tiết ở bản PDF được TEAMDRCAT biên soạn</p>
+                                        <button 
+                                            onClick={restartQuiz}
+                                            className="inline-flex items-center gap-2 bg-slate-100 hover:bg-slate-200 text-slate-700 px-6 py-3 rounded-xl font-bold transition-colors"
+                                        >
+                                            <i className="fa-solid fa-rotate-right text-lg"></i> Làm lại bài thi
+                                        </button>
+                                    </div>
+                                </div>
+                            )}
+
+                            {currentQ && (
+                                <div className="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden">
+                                    <div className="bg-teal-50/50 px-6 py-4 border-b border-slate-100 flex justify-between items-center">
+                                        <span className="font-bold text-teal-800 text-lg">
+                                            Câu {currentQ.id} <span className="text-teal-600/50 font-normal text-sm ml-1">({currentIndex + 1}/{questions.length})</span>
+                                        </span>
+                                        
+                                        <div className="flex items-center gap-3">
+                                            <button 
+                                                onClick={toggleFlag}
+                                                className={"flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-sm font-medium transition-colors " + (flagged.has(currentIndex) ? "bg-orange-100 text-orange-700 hover:bg-orange-200" : "text-slate-500 hover:bg-slate-100")}
+                                            >
+                                                <i className={"fa-solid fa-flag text-base " + (flagged.has(currentIndex) ? "text-orange-500" : "")}></i> 
+                                                <span className="hidden sm:inline">{flagged.has(currentIndex) ? 'Đã đánh dấu' : 'Đánh dấu'}</span>
+                                            </button>
+
+                                            {(isResult || !!answers[currentIndex]) && (
+                                                <span className={"px-3 py-1 rounded-full text-sm font-bold flex items-center gap-1 " + (answers[currentIndex] === currentQ.answer ? "bg-green-100 text-green-700" : "bg-red-100 text-red-700")}>
+                                                    {answers[currentIndex] === currentQ.answer 
+                                                        ? <i className="fa-solid fa-circle-check text-base"></i> 
+                                                        : <i className="fa-solid fa-circle-xmark text-base"></i>}
+                                                    {answers[currentIndex] === currentQ.answer ? 'Chính xác' : 'Sai'}
+                                                </span>
+                                            )}
+                                        </div>
+                                    </div>
+
+                                    <div className="p-6 sm:p-8">
+                                        <h3 className="text-xl text-slate-800 font-medium leading-relaxed mb-8">
+                                            {currentQ.question}
+                                        </h3>
+
+                                        <div className="space-y-3">
+                                            {['A', 'B', 'C', 'D'].map(key => {
+                                                if (!currentQ.options[key]) return null;
+                                                
+                                                const isSelected = answers[currentIndex] === key;
+                                                const isCorrectAnswer = currentQ.answer === key;
+                                                
+                                                const hasAnsweredCurrent = !!answers[currentIndex];
+                                                const showResultForThisQuestion = isResult || hasAnsweredCurrent;
+
+                                                let optionClass = "border-slate-200 text-slate-700 hover:border-teal-300 hover:bg-slate-50 cursor-pointer";
+                                                
+                                                if (showResultForThisQuestion) {
+                                                    optionClass = "border-slate-200 text-slate-500 opacity-60 cursor-default";
+                                                    if (isCorrectAnswer) {
+                                                        optionClass = "border-green-500 bg-green-50 text-green-800 font-medium ring-1 ring-green-500";
+                                                    } else if (isSelected && !isCorrectAnswer) {
+                                                        optionClass = "border-red-400 bg-red-50 text-red-700 line-through decoration-red-400 decoration-2";
+                                                    }
+                                                } else {
+                                                    if (isSelected) {
+                                                        optionClass = "border-teal-500 bg-teal-50 text-teal-800 ring-1 ring-teal-500 font-medium";
+                                                    }
+                                                }
+
+                                                return (
+                                                    <div 
+                                                        key={key}
+                                                        onClick={() => handleSelectAnswer(key)}
+                                                        className={"relative flex items-start gap-4 p-4 rounded-xl border-2 transition-all " + optionClass}
+                                                    >
+                                                        <div className={
+                                                            "shrink-0 w-8 h-8 rounded-lg flex items-center justify-center font-bold text-sm " + 
+                                                            (showResultForThisQuestion && isCorrectAnswer ? 'bg-green-500 text-white' : 
+                                                                showResultForThisQuestion && isSelected && !isCorrectAnswer ? 'bg-red-500 text-white' :
+                                                                isSelected && !showResultForThisQuestion ? 'bg-teal-500 text-white' : 'bg-slate-100 text-slate-500')
+                                                        }>
+                                                            {key}
+                                                        </div>
+                                                        <div className="flex-1 pt-1 text-base leading-relaxed">
+                                                            {currentQ.options[key]}
+                                                        </div>
+                                                        
+                                                        {showResultForThisQuestion && isCorrectAnswer && (
+                                                            <i className="fa-solid fa-circle-check absolute right-4 top-1/2 -translate-y-1/2 text-green-500 text-2xl"></i>
+                                                        )}
+                                                        {showResultForThisQuestion && isSelected && !isCorrectAnswer && (
+                                                            <i className="fa-solid fa-circle-xmark absolute right-4 top-1/2 -translate-y-1/2 text-red-400 text-2xl"></i>
+                                                        )}
+                                                    </div>
+                                                );
+                                            })}
+                                        </div>
+                                    </div>
+
+                                    <div className="bg-slate-50 px-6 py-4 border-t border-slate-100 flex items-center justify-between">
+                                        <button 
+                                            onClick={() => setCurrentIndex(prev => Math.max(0, prev - 1))}
+                                            disabled={currentIndex === 0}
+                                            className="flex items-center gap-2 px-5 py-2.5 rounded-lg font-medium text-slate-600 hover:bg-slate-200 disabled:opacity-30 transition-colors"
+                                        >
+                                            <i className="fa-solid fa-chevron-left text-xl"></i> <span className="hidden sm:inline">Câu Trước</span>
+                                        </button>
+                                        
+                                        <button 
+                                            onClick={() => setCurrentIndex(prev => Math.min(questions.length - 1, prev + 1))}
+                                            disabled={currentIndex === questions.length - 1}
+                                            className="flex items-center gap-2 px-5 py-2.5 rounded-lg font-bold text-white bg-teal-600 hover:bg-teal-700 disabled:opacity-30 transition-colors shadow-md hover:shadow-lg"
+                                        >
+                                            <span className="hidden sm:inline">Câu Tiếp Theo</span> <i className="fa-solid fa-chevron-right text-xl"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                            )}
+
+                            {!isResult && currentIndex === questions.length - 1 && (
+                                <div className="mt-8 text-center p-6 bg-blue-50 border border-blue-100 rounded-2xl md:hidden">
+                                    <p className="text-blue-800 mb-4 font-medium">Bạn đã đến câu cuối cùng!</p>
+                                    <button 
+                                        onClick={submitQuiz}
+                                        className="bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-8 rounded-xl flex items-center justify-center gap-2 mx-auto transition-all shadow-lg hover:shadow-blue-500/30"
+                                    >
+                                        <i className="fa-solid fa-paper-plane text-xl"></i> Nộp Bài & Xem Điểm
+                                    </button>
+                                </div>
+                            )}
+                            
+                            <div className="h-12"></div>
+                        </div>
+                    </main>
+                </div>
+            );
+        }
+
+        const root = ReactDOM.createRoot(document.getElementById('root'));
+        root.render(<App />);
+    </script>
+</body>
+</html>
